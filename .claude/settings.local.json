@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"D:/ZTG/Python/envs/bs_quant/Scripts/python\" main.py)"
+    ]
+  }
+}
